@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixelator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="favicon.png?v=3" />
+  <meta name="description" content="Transform your images with professional pixelation effects. Quick, easy, and efficient. Photos are not saved at all.">
+  <meta name="author" content="Pixelator Team">
+  <meta name="keywords" content="pixelate, image, editor, pixelator, photo effects">
+</head>
+<body>
+  <header class="top-banner">
+    <div class="logo">
+      <img src="pixel_logo.png" alt="Pixelator Logo" class="logo-img" /><div>Pixelator</div>
+    </div>
+    <p class="tagline">Transform your images with professional pixelation effects – Quick, easy, and efficient</p>
+    <p class="tagline">Photos are not saved at all</p>
+  </header>
+
+  <main class="main-grid">
+    <aside class="ad left-ad">Advertisement Space</aside>
+
+    <section class="content">
+      <div class="upload-section box">
+        <h2>Upload Your Image</h2>
+        <label class="upload-box">
+          <input type="file" id="upload" accept="image/*" hidden />
+          <div class="upload-area">
+            <span class="upload-icon">📤</span>
+            <p>Click to upload or drag and drop</p>
+            <small>PNG, JPG, GIF up to 10MB</small>
+          </div>
+        </label>
+      </div>
+
+      <div class="preview-section box">
+        <h3>Image Preview</h3>
+        <div id="preview" class="preview-box">Your image will appear here</div>
+      </div>
+
+      <div class="settings-section box">
+        <h3>Pixelation Settings</h3>
+        <label for="range">Pixelation Level</label>
+        <div class="range-wrapper">
+          <input type="range" id="range" min="1" max="8" value="4" />
+        </div>
+      </div>
+
+      <div class="result-section box">
+        <h3>Pixelated Result</h3>
+        <div id="result" class="preview-box">Your pixelated image will appear here</div>
+      </div>
+
+      <div class="actions">
+        <button id="download">⬇️ Download Image</button>
+        <button id="share">📤 Share Image</button>
+      </div>
+    </section>
+
+    <aside class="ad right-ad">Advertisement Space</aside>
+  </main>
+
+  <footer>
+    <div class="ad bottom-ad">Advertisement Banner Space</div>
+    <div class="footer-info">
+      <p>© 2025 Pixelator. All rights reserved.</p>
+      <nav>
+        <a href="#"></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
